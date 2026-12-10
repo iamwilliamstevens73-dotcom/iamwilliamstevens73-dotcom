@@ -1,3 +1,4 @@
+<div align="center"> " today i met who i'm gonna be from now on & he's a piece of shit. "
 <div align="center">
 <details>
   <summary><b>Please Read</b></summary>
